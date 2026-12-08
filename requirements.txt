@@ -1,0 +1,1 @@
+# Harici kutuphane kullanilmamistir (Python standart kutuphaneleri: csv, os).
