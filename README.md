@@ -4,9 +4,9 @@
 
 ## Özellikler
 - **Ağırlıklı Not Hesaplama:** Vize (%40) ve final (%60) notlarına göre dönem sonu ortalaması hesaplama.
-- **Akademik Kural Kontrolü:** Ortalaması 50 ve üzeri olan, final notu en az 50 olan ve devamsızlığı 4 günü aşmayan öğrencileri otomatik olarak `GEÇTİ`, diğerlerini `KALDI` olarak işaretleme.
+- **Akademik Kural Kontrolü:** Devamsızlığı 4 günü aşmayan, dönem sonu ortalaması en az **60** ve final notu en az **50** olan öğrencileri `Gecti`; diğerlerini `Kaldi (Not Yetersiz)` veya `Kaldi (Devamsizlik)` olarak sınıflandırma.
 - **Kalıcı CSV Depolama:** Girilen tüm kayıtları `data/notlar.csv` dosyasına ekleme ve istenildiğinde listeleme.
-- **Hata Yönetimi:** Hatalı girişlere (metin girilmesi, 0-100 dışı not aralığı, negatif devamsızlık, eksik dosya) karşı `try/except` koruması.
+- **Hata Yönetimi:** Hatalı girişlere (metin girilmesi, 0-100 dışı not aralığı, negatif devamsızlık, boş isim/ders, eksik dosya) karşı `try/except` koruması.
 
 ## Klasör Yapısı
 ```text
